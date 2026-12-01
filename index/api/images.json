@@ -3871,6 +3871,16 @@
     },
     {
       "architecture": "amd64",
+      "digest": "907fd9640c4ea0212c7d14b078ad5b438bff232287d076e6fa9f7fdd1b94a7bd",
+      "entrypoint": null,
+      "os": "linux",
+      "registry": "docker.io",
+      "repository": "rocker/cuda-spatial",
+      "size": 18422859780,
+      "tag": null
+    },
+    {
+      "architecture": "amd64",
       "digest": "8908ea621353b9ae073fee3844bfed4cf17c1dd7ace3264603b64fde0bc7ef01",
       "entrypoint": null,
       "os": "linux",
@@ -3987,6 +3997,16 @@
       "registry": "docker.io",
       "repository": "rocker/drd",
       "size": 1741545473,
+      "tag": null
+    },
+    {
+      "architecture": "amd64",
+      "digest": "01585e2f790fe69f37601bb0ab56496b0cfee1885b5273559e330ba7abe7d0a5",
+      "entrypoint": null,
+      "os": "linux",
+      "registry": "docker.io",
+      "repository": "rocker/drd",
+      "size": 1774026200,
       "tag": null
     },
     {
@@ -4361,6 +4381,16 @@
     },
     {
       "architecture": "amd64",
+      "digest": "05c9d80d190cb7bae30a5a634d7319276d8d0c2c3236cda1462d383e9db794f5",
+      "entrypoint": null,
+      "os": "linux",
+      "registry": "docker.io",
+      "repository": "rocker/ml-spatial",
+      "size": 9513402117,
+      "tag": null
+    },
+    {
+      "architecture": "amd64",
       "digest": "827ca22fc2919f47d9bef670e8e756bb542c1f582fa2b1257d92117b8ddd0ffa",
       "entrypoint": null,
       "os": "linux",
@@ -4561,6 +4591,16 @@
     },
     {
       "architecture": "amd64",
+      "digest": "2d3747a00e8021a89145d067b30c41b363eeabf50a2a8916b539299e8a860282",
+      "entrypoint": null,
+      "os": "linux",
+      "registry": "docker.io",
+      "repository": "rocker/r-devel",
+      "size": 5186466244,
+      "tag": null
+    },
+    {
+      "architecture": "amd64",
       "digest": "1c2f5e395f0b265ea9771f763ab438242bd5d35b74f001f6e4b4c71b084e73cf",
       "entrypoint": null,
       "os": "linux",
@@ -4701,6 +4741,16 @@
     },
     {
       "architecture": "amd64",
+      "digest": "8d1ed86b50d866487cfe79d67ff34f8c33810369e69cb480f5dca91fb26e3e53",
+      "entrypoint": null,
+      "os": "linux",
+      "registry": "docker.io",
+      "repository": "rocker/r-devel-san",
+      "size": 5367876291,
+      "tag": null
+    },
+    {
+      "architecture": "amd64",
       "digest": "d2b27942e5e174a45e7ad6b4851e2084022af4bee6a3037447941120e61d7e06",
       "entrypoint": null,
       "os": "linux",
@@ -4837,6 +4887,16 @@
       "registry": "docker.io",
       "repository": "rocker/r-devel-ubsan-clang",
       "size": 6230736155,
+      "tag": null
+    },
+    {
+      "architecture": "amd64",
+      "digest": "741b58ede3516630576e30ca2f173c62f222191f322f718d1c76bb919fc67611",
+      "entrypoint": null,
+      "os": "linux",
+      "registry": "docker.io",
+      "repository": "rocker/r-devel-ubsan-clang",
+      "size": 6190485573,
       "tag": null
     },
     {
